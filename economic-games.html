@@ -1,87 +1,57 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en-GB">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Interactive economics games for teaching and outreach by Ross McKenzie.">
-  <title>Economics Games — Ross McKenzie</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap" rel="stylesheet">
+  <title>Economics games — Ross McKenzie</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="wrap">
+    <a class="name" href="index.html">Ross McKenzie</a>
+    <nav aria-label="Main">
+      <a href="research.html">Research</a>
+      <a href="teaching.html">Teaching</a>
+      <a href="economic-games.html" aria-current="page">Games</a>
+      <a href="other-publications.html">Writing</a>
+      <a href="cv.pdf">CV</a>
+    </nav>
+  </header>
 
-  <nav>
-    <div class="container">
-      <a href="index.html" class="nav-name">Ross McKenzie</a>
-      <ul class="nav-links">
-        <li><a href="research.html">Research</a></li>
-        <li><a href="teaching.html">Teaching</a></li>
-        <li><a href="economic-games.html" class="active">Games</a></li>
-        <li><a href="other-publications.html">Other</a></li>
-        <li><a href="cv.pdf">CV</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </div>
-  </nav>
+  <main id="main" class="wrap inner">
+    <h1 class="heading">Economics games</h1>
+    <p class="games-intro">I designed these games for open days and classroom demonstrations. You can play both without any previous knowledge of economics.</p>
 
-  <main>
-    <div class="container">
+    <article class="game">
+      <a href="campus-coffee-market/" tabindex="-1" aria-hidden="true">
+        <img src="campus-coffee-market/social-preview-v3.png" width="1200" height="630" alt="A hand-drawn customer buying coffee from a campus stall">
+      </a>
+      <div>
+        <h2>Campus Coffee Market</h2>
+        <p class="topic">Agent-based market simulation</p>
+        <p>Predict what will happen to prices and sales when demand or supply changes. Watch students and coffee shops respond, then try introducing price controls.</p>
+        <a href="campus-coffee-market/">Play Campus Coffee Market →</a>
+      </div>
+    </article>
 
-      <section>
-        <p class="section-label">Teaching and Outreach</p>
-        <h1 class="page-title">Economics Games</h1>
-      </section>
-
-      <section>
-        <article class="game-card">
-          <a href="campus-coffee-market/" class="game-preview">
-            <img src="campus-coffee-market/social-preview-v3.png" alt="A hand-drawn customer buying coffee from a campus stall">
-          </a>
-          <div class="game-copy">
-            <p class="game-kicker">Agent-based market simulation</p>
-            <h2><a href="campus-coffee-market/">Campus Coffee Market</a></h2>
-            <p>
-              Predict how a shock will affect a university coffee market, then watch students and coffee shops respond as prices and quantities adjust.
-            </p>
-            <ul class="game-features">
-              <li>No previous economics knowledge required</li>
-              <li>Designed for open days and classroom demonstrations</li>
-              <li>Includes demand and supply shocks and price controls</li>
-            </ul>
-            <a href="campus-coffee-market/" class="game-link">Play Campus Coffee Market &rarr;</a>
-          </div>
-        </article>
-
-        <article class="game-card">
-          <a href="opportunity-fc/" class="game-preview">
-            <img src="opportunity-fc/art/brand/opportunity-fc-link-thumbnail-v4.png" alt="Hand-drawn football players on a green pitch for Opportunity FC">
-          </a>
-          <div class="game-copy">
-            <p class="game-kicker">Opportunity cost game</p>
-            <h2><a href="opportunity-fc/">Opportunity FC</a></h2>
-            <p>
-              Build a five-a-side football squad under a fixed budget, then decide whether signing a superstar is worth the sacrifices needed to fund the transfer.
-            </p>
-            <ul class="game-features">
-              <li>No previous economics knowledge required</li>
-              <li>Compare financial cost with opportunity cost</li>
-              <li>Designed for open days and classroom demonstrations</li>
-            </ul>
-            <a href="opportunity-fc/" class="game-link">Play Opportunity FC &rarr;</a>
-          </div>
-        </article>
-      </section>
-
-    </div>
+    <article class="game">
+      <a href="opportunity-fc/" tabindex="-1" aria-hidden="true">
+        <img src="opportunity-fc/art/brand/opportunity-fc-link-thumbnail-v4.png" width="1200" height="630" alt="Hand-drawn football players on a green pitch for Opportunity FC">
+      </a>
+      <div>
+        <h2>Opportunity FC</h2>
+        <p class="topic">Opportunity cost game</p>
+        <p>Build a five-a-side team with a £25 million budget. Compare the price of signing a superstar with the opportunity cost of the players you give up.</p>
+        <a href="opportunity-fc/">Play Opportunity FC →</a>
+      </div>
+    </article>
   </main>
 
-  <footer>
-    <div class="container">
-      Ross McKenzie &middot; University of Dundee
-    </div>
+  <footer class="wrap">
+    <span>Ross McKenzie &nbsp;·&nbsp; University of Dundee</span>
+    <a href="contact.html">Contact</a>
   </footer>
-
 </body>
 </html>
