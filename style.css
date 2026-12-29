@@ -51,12 +51,12 @@ header, nav, .links, .heading, footer { display: flex; align-items: center; }
 header, footer { justify-content: space-between; gap: 20px; }
 header { padding: 38px 0 24px; border-bottom: 2px solid var(--sage); }
 .name, .heading, .heading h2 {
-  font: italic 400 42px/1.04 var(--display);
+  font: 400 42px/1.04 var(--display);
   letter-spacing: -.035em;
   color: var(--teal);
 }
 .name { color: var(--blue); font-size: 60px; }
-.name::after { content: "."; color: var(--orange); font-style: normal; }
+.name::after { content: "."; color: var(--orange); }
 nav { gap: 32px; font-size: 17px; color: var(--teal); flex-wrap: wrap; }
 .heading { gap: 23px; margin-bottom: 27px; }
 .heading::after { content: ""; flex: 1; height: 2px; background: var(--sage); }
@@ -99,7 +99,6 @@ footer {
 }
 .lead { margin-bottom: 18px; }
 .lead a {
-  font-style: italic;
   text-decoration: underline var(--orange) 2px;
   text-underline-offset: .11em;
 }
@@ -130,7 +129,8 @@ footer {
   color: var(--muted);
   margin-top: 7px;
 }
-time { color: var(--orange); font: italic 27px/1.15 var(--display); }
+.entry em { font-style: normal; }
+time { color: var(--orange); font: 27px/1.15 var(--display); }
 .draft > div { grid-column: 2; }
 .feature { max-width: 830px; }
 .feature h2 { margin-bottom: 16px; }
@@ -167,7 +167,7 @@ time { color: var(--orange); font: italic 27px/1.15 var(--display); }
 .questions { padding-left: 2.1em; margin: 0; max-width: 80ch; }
 .questions li { padding-left: .45em; text-wrap: pretty; }
 .questions li + li { margin-top: 14px; }
-.questions li::marker { font: italic 25px/1 var(--display); color: var(--orange); }
+.questions li::marker { font: 25px/1 var(--display); color: var(--orange); }
 @media (max-width: 850px) {
   .project { display: block; margin: 25px 0 32px; }
   .funding { margin-top: 28px; padding: 24px 0 0; border: 0; border-top: 1px solid var(--sage); }
